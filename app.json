@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "c32cb7a4-3966-435f-9e43-ae79efcd9dd3"
+      }
+    },
+    "android": {
+      "package": "com.dev99vivek09.workspace"
+    }
+  }
+}
